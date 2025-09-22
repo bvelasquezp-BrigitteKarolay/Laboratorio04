@@ -1,0 +1,96 @@
+cat > index.html <<'HTML'
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Laboratorio 04 — Index (Brigitte Karolay Velasquez Puma)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- index.html: Estudiante: Brigitte Karolay Velasquez Puma -->
+</head>
+<body>
+<!-- Lista desordenada: comidas favoritas -->
+  <header>
+    <h1>Laboratorio 04 — Introducción al Desarrollo Web</h1>
+    <p><strong>Estudiante:</strong> Brigitte Karolay Velasquez Puma</p>
+  </header>
+
+  <section id="comidas-favoritas">
+    <h2>Mis 5 comidas favoritas</h2>
+    <ul>
+      <li>Ceviche</li>
+      <li>Lomo saltado</li>
+      <li>Ají de gallina</li>
+      <li>Tacu tacu con estofado</li>
+      <li>Anticuchos</li>
+    </ul>
+  </section>
+<!-- Lista ordenada: algoritmo secuencial -->
+
+  <section id="algoritmo-secuencial">
+    <h2>Algoritmo secuencial: Preparar un sándwich</h2>
+    <ol>
+      <li>Reunir ingredientes.</li>
+      <li>Untar mantequilla en el pan.</li>
+      <li>Colocar jamón y queso.</li>
+      <li>Calentar hasta dorar.</li>
+      <li>Servir.</li>
+    </ol>
+  </section>
+ <!-- Lista ordenada con condiciones y repeticiones -->
+  <section id="algoritmo-condiciones">
+    <h2>Algoritmo con condiciones y repeticiones: Validar contraseña</h2>
+    <ol>
+      <li>Inicializar intentos = 0.</li>
+      <li>Mientras intentos &lt; 3:
+        <ol type="a">
+          <li>Pedir contraseña.</li>
+          <li>Si correcta → mostrar "Acceso concedido".</li>
+          <li>Si incorrecta → intentos = intentos + 1.</li>
+        </ol>
+      </li>
+      <li>Si intentos == 3 → mostrar "Acceso denegado".</li>
+    </ol>
+  </section>
+
+  <section id="hobbies">
+    <h2>Hobbies y recursos</h2>
+    <ul>
+      <li>Lectura
+        <ul>
+          <li>Biblioteca local</li>
+          <li>Club de lectura</li>
+        </ul>
+      </li>
+      <li>Desarrollo web
+        <ul>
+          <li>VS Code</li>
+          <li>MDN Web Docs</li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
+  <section id="enlaces">
+    <h2>Enlaces</h2>
+    <ul>
+      <li><a href="#comidas-favoritas">Ir a comidas favoritas (ancla)</a></li>
+      <li><a href="cuenta.html">Ir a cuenta.html (enlace interno)</a></li>
+      <li><a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN (externo, nueva pestaña)</a></li>
+    </ul>
+    <p>
+      <a href="https://developer.mozilla.org" target="_blank" rel="noopener">
+        <img src="https://via.placeholder.com/320x120.png?text=MDN" alt="MDN ejemplo" />
+      </a>
+    </p>
+  </section>
+
+  <footer>
+    <p>Fin de index.html — comentado (ejercicio 4).</p>
+  </footer>
+</body>
+</html>
+
+
+
+
